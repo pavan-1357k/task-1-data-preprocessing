@@ -15,7 +15,7 @@ python preprocessing.py
 4. **Encoding:** Sex mapped to 0/1, Embarked one-hot encoded.
 5. **Scaling:** Age and Fare standardized.
 
-Result: 751 rows, 10 columns, no missing values (`data/titanic_cleaned.csv`). The console log is in `output.txt`.
+Result: 751 rows, 10 columns, no missing values (`titanic_cleaned.csv`). The console log is in `output.txt`.
 
 **Limitations:** removed rows survived more often (59.3%) than kept rows (34.5%), so outlier removal can bias a model. For modelling, split train/test first and fit the imputer, IQR limits and scaler on the training set only.
 
