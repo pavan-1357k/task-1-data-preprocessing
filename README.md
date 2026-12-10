@@ -20,9 +20,9 @@ Result: 751 rows, 10 columns, no missing values (`data/titanic_cleaned.csv`). Th
 **Limitations:** removed rows survived more often (59.3%) than kept rows (34.5%), so outlier removal can bias a model. For modelling, split train/test first and fit the imputer, IQR limits and scaler on the training set only.
 
 ## Plots
-![Missing values](images/missing_values.png)
-![Before](images/boxplots_before.png)
-![After](images/boxplots_after.png)
+![Missing values](missing_values.png)
+![Before](boxplots_before.png)
+![After](boxplots_after.png)
 
 ## Interview Questions
 1. **Types of missing data:** MCAR (missing completely at random), MAR (depends on other observed columns), MNAR (depends on the missing value itself).
